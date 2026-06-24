@@ -2,7 +2,7 @@ import Notion from "./lib/Notion.js";
 import "dotenv/config";
 
 (async () => {
-  let lists = await Notion.getStocks(process.env.DATABASE_ID);
+  let lists = await Notion.queryAllPages(process.env.DATABASE_ID);
 
   const FIELD_NAME_PRICE = "現價";
   const FIELD_NAME_CODE = "Code";
