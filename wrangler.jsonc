@@ -1,7 +1,7 @@
 
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "my-cron-worker",
+  "name": "notion-tw-stock",
   "main": "index.js",
   "compatibility_date": "2026-11-27",
   "triggers": {
