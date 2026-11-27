@@ -1,0 +1,12 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "my-cron-worker",
+  "main": "index.js",
+  "compatibility_date": "2026-11-27",
+  "triggers": {
+    "crons": [
+      "35 5 * * 2-6"
+    ]
+  }
+}
